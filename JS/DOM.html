@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,body,*{
+            background-color: yelloy;
+            margin: 0;
+            padding: auto;
+            margin-top: 20px;
+        }
+        div{
+            background-color: beige;
+            width: 500px;
+            height: auto;
+            margin: auto;
+            padding: 5px;
+            padding-bottom: 10px;
+            text-align: center;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <h1 id="heading">Dom Heading</h1>
+    <p class="par">Paragraph 01</p>
+    <p class="par">Paragraph 02</p>
+    </div>
+    <script>
+        const Heading=document.getElementById("heading");
+        Heading.innerHTML="<strong>Manuplated</strong>";
+        Heading.style.color="blue";
+        const Paragraph=document.getElementsByClassName("par");
+        Paragraph[0].innerHTML="THIS paragraph has been changed."
+        Paragraph[1].style.color="red";
+        Paragraph[1].style.fontSize = "30px";
+    </script>
+</body>
+</html>  
