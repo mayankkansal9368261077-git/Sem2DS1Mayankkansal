@@ -6,3 +6,8 @@ function oddeven() {
         document.getElementById("result").innerHTML = "<p>Result: Odd</p>";
     }
 }
+
+
+
+
+
